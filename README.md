@@ -4,6 +4,12 @@ Ferramenta com **interface gráfica desktop (WPF / C# / .NET 8)** usando **FFmpe
 
 ---
 
+<img width="1244" height="908" alt="Captura de tela 2026-12-03 193926" src="https://github.com/user-attachments/assets/9294185e-2476-4955-87db-f7df7367c8db" />
+
+
+
+
+
 ## 🖥️ Interface Gráfica (WPF / .NET 8)
 
 ### ✨ Funcionalidades
